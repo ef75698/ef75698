@@ -2,9 +2,11 @@
 I'm Eyossias Fisseha
 
 ---
-💻Frontend Developer and Digital marketing expert
-🌱 I’m currently learning DSA(Data structures and algorithms)
+
+💻Frontend Developer and Digital Marketing Expert. </br>
+🌱 I’m currently learning DSA(Data structures and algorithms). </br>
 🎓 Currently pursuing in BSc in Computer Science at Addis Ababa University, Ethiopia.
+
 ---
 
 <!--
