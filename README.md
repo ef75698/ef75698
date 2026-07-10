@@ -28,6 +28,16 @@ I'm Eyossias Fisseha
 
 ---
 
+---
+
+🔗Connect with Me
+- **Gmail:** [eyossias48@gmail.com](mailto:eyossias48@gmail.com)
+
+- **GitHub:** [ef75698](https://github.com/ef75698)
+
+---
+ 
+
 <!--
 **ef75698/ef75698** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
