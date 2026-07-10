@@ -1,4 +1,11 @@
 ## Hi there 👋
+I'm Eyossias Fisseha
+
+---
+💻Frontend Developer and Digital marketing expert
+🌱 I’m currently learning DSA(Data structures and algorithms)
+🎓 Currently pursuing in BSc in Computer Science at Addis Ababa University, Ethiopia.
+---
 
 <!--
 **ef75698/ef75698** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
